@@ -205,3 +205,21 @@ h2 {
     font-size: 14px;
     font-weight: 600;
 }
+
+/* Project page typography and spacing */
+
+main > h2 {
+    margin-top: 50px;
+    margin-bottom: 22px;
+}
+
+main > p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+main > h2:first-of-type {
+    margin-top: 35px;
+}
