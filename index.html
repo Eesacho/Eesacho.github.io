@@ -7,172 +7,267 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Eesa Chohan | Portfolio</title>
+    <title>Eesa Chohan | Personal Portfolio</title>
 
-    <link rel="stylesheet" href="style.css?v=2">
+    <meta name="description"
+          content="Explore the engineering projects, leadership experience and achievements of Eesa Chohan.">
+
+    <link rel="stylesheet" href="style.css?v=5">
 </head>
 
 <body>
 
-<header>
-    <h1>Eesa Chohan</h1>
-    <h2>Aerospace Engineering Student</h2>
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+    <a href="#" class="logo">EC.</a>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/Eesacho"
+           target="_blank"
+           rel="noopener">GitHub</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<header id="home">
+
+    <span class="hero-label">
+        Engineering / Leadership / Innovation
+    </span>
+
+    <h1>Eesa Chohan.</h1>
+
+    <div class="hero-tagline">
+        Ideas into reality.
+    </div>
 
     <p>
-        CFD • CAD • Programming • Aerodynamics
+        Aerospace Engineering Student
+        at the University of Sheffield.
     </p>
+
+    <p>
+        A collection of my engineering projects,
+        experiences and achievements, both within
+        and beyond the classroom.
+    </p>
+
+    <a href="#engineering" class="hero-button">
+        Explore my work &rarr;
+    </a>
+
 </header>
+
 
 <main>
 
-    <section class="about">
-        <h2>About Me</h2>
+    <!-- ABOUT ME -->
+
+    <section id="about" class="about">
+
+        <span class="section-label">An Introduction</span>
+
+        <h2>About me.</h2>
 
         <p>
-            I am an Aerospace Engineering student with a strong
-            interest in aerodynamics, computational fluid dynamics,
-            aircraft design and programming.
-
-            Through academic and personal projects, I am developing
-            practical skills in CAD, simulation, numerical modelling
-            and engineering problem-solving.
+            I am an Aerospace Engineering student with
+            a strong interest in aerodynamics,
+            computational fluid dynamics, aircraft
+            design and programming.
         </p>
+
+        <p>
+            Through academic and personal projects,
+            I am developing practical skills in
+            CAD, simulation, numerical modelling
+            and engineering problem-solving.
+            My interests also extend beyond engineering
+            into leadership, teamwork and personal
+            development.
+        </p>
+
     </section>
 
 
-    <h2>Selected Projects</h2>
+    <!-- ENGINEERING PROJECTS -->
 
+    <section id="engineering">
 
-    <!-- CFD PROJECT -->
-
-    <div class="project featured-project">
-
-        <div class="featured-content">
-
-            <span class="project-label">
-                COMPUTATIONAL AERODYNAMICS
-            </span>
-
-            <h3>CFD & Airfoil Analysis</h3>
-
-            <p>
-                Investigating Joukowski aerofoil flow using
-                OpenFOAM RANS simulations, analytical potential
-                flow and physics-informed neural networks.
-            </p>
-
-            <div class="project-tags">
-                <span>OpenFOAM</span>
-                <span>Python</span>
-                <span>PyTorch</span>
-            </div>
-
-            <a href="cfd.html" class="project-link">
-                View Project &rarr;
-            </a>
-
-        </div>
-
-        <div class="featured-image">
-            <img src="openfoam-result.png"
-                 alt="OpenFOAM CFD simulation">
-        </div>
-
-    </div>
-
-
-    <!-- GLIDER PROJECT -->
-
-    <div class="project featured-project">
-
-        <div class="featured-content">
-
-            <span class="project-label">
-                AIRCRAFT DESIGN
-            </span>
-
-            <h3>Around-the-Pole Glider</h3>
-
-            <p>
-                Design and development of a lightweight aircraft,
-                with primary responsibility for fuselage geometry,
-                CAD modelling and manufacturing preparation.
-            </p>
-
-            <div class="project-tags">
-                <span>CAD</span>
-                <span>Aerodynamics</span>
-                <span>Manufacturing</span>
-            </div>
-
-            <a href="glider.html" class="project-link">
-                View Project &rarr;
-            </a>
-
-        </div>
-
-        <div class="featured-image">
-            <img src="glider_final_cad_clean.png"
-                 alt="CAD model of Around-the-Pole Glider">
-        </div>
-
-    </div>
-
-<!-- UAS PROJECT -->
-
-<div class="project featured-project">
-
-    <div class="featured-content">
-
-        <span class="project-label">
-            UAS DESIGN & PROJECT MANAGEMENT
+        <span class="section-label">
+            01 / Engineering
         </span>
 
-        <h3>N.I.G.E.L. – Modular UAS Design</h3>
+        <h2>Selected work.</h2>
 
-        <p>
-            Led a multidisciplinary engineering team
-            developing a modular and sustainable quadcopter,
-            combining structural analysis, manufacturing,
-            physical testing and iterative design improvements.
-        </p>
+        <div class="projects-grid">
 
-        <div class="project-tags">
-            <span>Project Management</span>
-            <span>FEA</span>
-            <span>Manufacturing</span>
+
+            <!-- CFD PROJECT -->
+
+            <article class="project-tile">
+
+                <div class="tile-image">
+
+                    <img src="openfoam-result.png"
+                         alt="OpenFOAM aerofoil flow simulation">
+
+                </div>
+
+                <div class="tile-content">
+
+                    <span class="project-label">
+                        01 / Computational Aerodynamics
+                    </span>
+
+                    <h3>CFD &amp; Airfoil Analysis</h3>
+
+                    <p>
+                        Investigating Joukowski aerofoil
+                        flow using OpenFOAM RANS simulations,
+                        analytical potential flow and
+                        physics-informed neural networks.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>OpenFOAM</span>
+                        <span>Python</span>
+                        <span>PyTorch</span>
+                    </div>
+
+                    <a href="cfd.html" class="project-link">
+                        Explore Project &rarr;
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- GLIDER PROJECT -->
+
+            <article class="project-tile">
+
+                <div class="tile-image">
+
+                    <img src="glider_final_cad_clean.png"
+                         alt="Around-the-Pole Glider CAD model">
+
+                </div>
+
+                <div class="tile-content">
+
+                    <span class="project-label">
+                        02 / Aircraft Design
+                    </span>
+
+                    <h3>Around-the-Pole Glider</h3>
+
+                    <p>
+                        Design and development of a
+                        lightweight aircraft, with primary
+                        responsibility for fuselage geometry,
+                        CAD modelling and manufacturing
+                        preparation.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>CAD</span>
+                        <span>Aerodynamics</span>
+                        <span>Manufacturing</span>
+                    </div>
+
+                    <a href="glider.html" class="project-link">
+                        Explore Project &rarr;
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- NIGEL PROJECT -->
+
+            <article class="project-tile">
+
+                <div class="tile-image">
+
+                    <img src="uas-cad.jpg"
+                         alt="NIGEL modular quadcopter CAD model">
+
+                </div>
+
+                <div class="tile-content">
+
+                    <span class="project-label">
+                        03 / UAS Design &amp; Leadership
+                    </span>
+
+                    <h3>N.I.G.E.L. — Modular UAS</h3>
+
+                    <p>
+                        Led a multidisciplinary engineering
+                        team developing a modular and
+                        sustainable quadcopter, alongside
+                        independent Python modelling of
+                        propulsion performance and battery
+                        endurance.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Project Management</span>
+                        <span>Python</span>
+                        <span>FEA</span>
+                        <span>Flight Testing</span>
+                    </div>
+
+                    <a href="uas.html" class="project-link">
+                        Explore Project &rarr;
+                    </a>
+
+                </div>
+
+            </article>
+
         </div>
 
-        <a href="uas.html" class="project-link">
-            View Project &rarr;
-        </a>
-
-    </div>
-
-<div class="featured-image">
-
-    <img src="uas-cad.jpg"
-         alt="CAD model of the N.I.G.E.L. quadcopter">
-
-</div>
-
-</div>
-
-
-    <!-- PROGRAMMING PROJECTS -->
-
-    <div class="project">
-
-        <h3>Programming Projects</h3>
-
-        <p>
-            Engineering programming projects using Python,
-            C and machine-learning techniques.
-        </p>
-
-    </div>
+    </section>
 
 </main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-name">
+        Eesa Chohan.
+    </div>
+
+    <p>
+        Engineering. Leadership. Innovation.
+    </p>
+
+    <a href="https://github.com/Eesacho"
+       target="_blank"
+       rel="noopener">GitHub</a>
+
+    <p>
+        &copy; 2026 Eesa Chohan
+    </p>
+
+</footer>
+
+</body>
+
+</html>
 
 </body>
 </html>
