@@ -353,30 +353,45 @@ main > h2:first-of-type {
     }
 }
 
+
 /* Engineering Results Tables */
 
 .table-container {
     width: 100%;
     overflow-x: auto;
     margin: 25px 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
 }
 
 .engineering-table {
     width: 100%;
     border-collapse: collapse;
     font-size: 15px;
-    text-align: left;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.engineering-table thead {
+    background-color: #0f172a;
+    color: white;
 }
 
 .engineering-table th {
-    background-color: #0f172a;
-    color: white;
-    padding: 14px;
+    padding: 18px 15px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 .engineering-table td {
-    padding: 14px;
-    border-bottom: 1px solid #e5e7eb;
+    padding: 18px 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.engineering-table th:first-child,
+.engineering-table td:first-child {
+    text-align: left;
+    padding-left: 20px;
 }
 
 .engineering-table tbody tr:nth-child(even) {
@@ -386,3 +401,17 @@ main > h2:first-of-type {
 .engineering-table tbody tr:hover {
     background-color: #eef2ff;
 }
+
+.engineering-table td:first-child {
+    font-weight: 600;
+}
+
+.engineering-table td:last-child {
+    font-weight: 700;
+    color: #1e3a8a;
+}
+
+.engineering-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
