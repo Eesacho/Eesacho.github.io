@@ -1,70 +1,189 @@
 
-/* General Website Styling */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* DESIGN SYSTEM */
+
+:root {
+    --background: #171715;
+    --surface: #24231f;
+    --surface-light: #2d2b26;
+    --gold: #d5b681;
+    --ivory: #f4e9d7;
+    --muted: #b8b2a9;
+    --border: #403b32;
+}
 
 * {
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f5f7fa;
-    color: #1f2937;
+html {
+    scroll-behavior: smooth;
 }
 
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--ivory);
+    font-family: 'DM Sans', Arial, sans-serif;
+    line-height: 1.7;
+}
+
+::selection {
+    background: var(--gold);
+    color: var(--background);
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 8%;
+    border-bottom: 1px solid var(--border);
+    background: var(--background);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--gold);
+    font-size: 28px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* HEADER */
+
 header {
-    background-color: #0f172a;
-    color: white;
-    padding: 80px 10%;
+    background: linear-gradient(
+        120deg,
+        #171715,
+        #242019
+    );
+    padding: 100px 10%;
+    border-bottom: 1px solid var(--border);
 }
 
 header h1 {
-    font-size: 50px;
-    margin-bottom: 10px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(42px, 7vw, 90px);
+    line-height: 1.15;
+    margin: 15px 0;
+    color: var(--ivory);
+}
+
+header h2 {
+    font-weight: 400;
+    color: var(--gold);
+    font-size: 26px;
+    margin: 15px 0;
 }
 
 header p {
-    font-size: 20px;
-    color: #cbd5e1;
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 700px;
 }
 
+.hero-label {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.hero-tagline {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.hero-button {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 13px 25px;
+    text-decoration: none;
+    margin-top: 25px;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+.hero-button:hover {
+    background: var(--gold);
+    color: var(--background);
+}
+
+/* GENERAL CONTENT */
+
 main {
-    width: 80%;
-    max-width: 1100px;
-    margin: 60px auto;
+    width: 85%;
+    max-width: 1200px;
+    margin: 65px auto;
 }
 
 h2 {
-    font-size: 32px;
-    margin-bottom: 30px;
-}
-
-/* Homepage Project Cards */
-
-.project {
-    background-color: white;
-    padding: 25px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 34px;
+    font-weight: 500;
     margin-bottom: 25px;
-    border-radius: 12px;
 }
 
-.project h3 {
-    margin-top: 0;
-    font-size: 24px;
+main > h2 {
+    margin-top: 60px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 15px;
 }
 
-.project p {
-    color: #4b5563;
-    line-height: 1.6;
+main > p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 1000px;
 }
 
-/* About Me Section */
+h3 {
+    color: var(--ivory);
+    font-weight: 600;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+/* ABOUT ME */
 
 .about {
-    background-color: white;
-    padding: 30px;
-    margin-bottom: 50px;
-    border-radius: 12px;
+    padding: 35px;
+    margin-bottom: 60px;
+    border-left: 2px solid var(--gold);
+    background: var(--surface);
 }
 
 .about h2 {
@@ -72,47 +191,229 @@ h2 {
 }
 
 .about p {
-    font-size: 18px;
-    line-height: 1.8;
-    color: #4b5563;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 16px;
 }
 
-/* CFD Results Section */
+/* SECTION LABELS */
+
+.section-label {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* PROJECT GRID */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* PROJECT CARDS */
+
+.project {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.project h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.project p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.project-label {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+/* EXISTING FEATURED CARDS */
+
+.project.featured-project {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+}
+
+.featured-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.featured-image {
+    flex: 0 0 42%;
+    min-width: 0;
+}
+
+.featured-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+}
+
+/* NEW GRID PROJECT CARDS */
+
+.project-tile {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.project-tile:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.tile-image {
+    background: #22221f;
+    height: 250px;
+    overflow: hidden;
+}
+
+.tile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.project-tile:hover img {
+    transform: scale(1.035);
+}
+
+.tile-content {
+    padding: 28px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tile-content h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 27px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 5px 0 12px;
+}
+
+.tile-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.tile-content .project-link {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* TECHNICAL SKILL TAGS */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.project-tags span {
+    border: 1px solid #514738;
+    background: #302b23;
+    color: var(--gold);
+    padding: 5px 11px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+/* LINKS */
+
+a {
+    color: var(--gold);
+}
+
+.project-link {
+    display: inline-block;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 15px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.project-link:hover {
+    border-color: var(--gold);
+}
+
+/* PROJECT RESULTS */
 
 .results-section {
-    margin-top: 25px;
+    margin-top: 30px;
 }
 
 .result-card {
-    background-color: white;
-    padding: 25px;
-    border-radius: 12px;
+    background: var(--surface);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
     margin-bottom: 25px;
-    border: 1px solid #e5e7eb;
 }
 
 .result-card h3,
 .result-card h4 {
+    color: var(--ivory);
     margin-top: 0;
 }
 
 .result-card p {
-    line-height: 1.7;
-    color: #4b5563;
+    color: var(--muted);
+    line-height: 1.8;
 }
-
-/* Image Sizing */
 
 .project-image {
     display: block;
     width: 100%;
-    max-width: 550px;
+    max-width: 600px;
     height: auto;
-    margin: 20px auto;
-    border-radius: 10px;
+    margin: 25px auto;
+    border-radius: 4px;
 }
-
-/* Side-by-Side Comparison */
 
 .comparison-grid {
     display: grid;
@@ -128,32 +429,7 @@ h2 {
     max-width: 100%;
 }
 
-/* Mobile Responsiveness */
-
-@media (max-width: 700px) {
-    header {
-        padding: 50px 6%;
-    }
-
-    header h1 {
-        font-size: 36px;
-    }
-
-    main {
-        width: 90%;
-        margin: 35px auto;
-    }
-
-    .comparison-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .result-card {
-        padding: 18px;
-    }
-}
-
-/* Glider Flight Results */
+/* PERFORMANCE STATISTICS */
 
 .glider-stats {
     display: grid;
@@ -163,259 +439,81 @@ h2 {
 }
 
 .stat-card {
-    background: white;
-    border: 1px solid #e5e7eb;
-    border-radius: 12px;
-    padding: 25px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--gold);
+    border-radius: 4px;
+    padding: 28px 20px;
     text-align: center;
 }
 
 .stat-card h3 {
-    color: #0f172a;
-    font-size: 28px;
+    color: var(--gold);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+    font-weight: 500;
     margin: 0 0 10px;
 }
 
 .stat-card p {
-    color: #64748b;
+    color: var(--muted);
+    font-size: 13px;
     margin: 0;
 }
 
-@media (max-width: 700px) {
-    .glider-stats {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Project skill tags */
-
-.project-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 20px 0 35px;
-}
-
-.project-tags span {
-    display: inline-block;
-    background-color: #e8eefc;
-    color: #253b80;
-    padding: 9px 14px;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: 600;
-}
-
-/* Project page typography and spacing */
-
-main > h2 {
-    margin-top: 50px;
-    margin-bottom: 22px;
-}
-
-main > p {
-    font-size: 17px;
-    line-height: 1.8;
-    color: #4b5563;
-    margin-bottom: 20px;
-}
-
-main > h2:first-of-type {
-    margin-top: 35px;
-}
-
-/* Featured Project Cards */
-
-.featured-project {
-    display: flex;
-    align-items: center;
-    gap: 35px;
-    padding: 30px;
-    border: 1px solid #e5e7eb;
-    transition: transform 0.2s ease,
-                box-shadow 0.2s ease;
-}
-
-.featured-project:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
-}
-
-.featured-content {
-    flex: 1;
-    min-width: 0;
-}
-
-.project-label {
-    display: block;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
-    color: #64748b;
-    margin-bottom: 15px;
-}
-
-.featured-content h3 {
-    font-size: 28px;
-    margin-bottom: 15px;
-}
-
-.featured-content p {
-    font-size: 16px;
-    line-height: 1.7;
-}
-
-.featured-image {
-    flex: 0 0 42%;
-    min-width: 0;
-}
-
-.featured-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 10px;
-    border: 1px solid #e5e7eb;
-}
-
-.project-link {
-    display: inline-block;
-    color: #2563eb;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 10px;
-}
-
-.project-link:hover {
-    text-decoration: underline;
-}
-
-/* Featured Cards on Mobile */
-
-@media (max-width: 700px) {
-    .featured-project {
-        flex-direction: column-reverse;
-        align-items: stretch;
-        padding: 20px;
-        gap: 20px;
-    }
-
-    .featured-image {
-        flex-basis: auto;
-        width: 100%;
-    }
-
-    .featured-content h3 {
-        font-size: 24px;
-    }
-}
-
-/* Homepage featured project layout */
-
-.project.featured-project {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 35px;
-    padding: 30px;
-}
-
-.featured-content {
-    flex: 1 1 58%;
-    min-width: 0;
-}
-
-.featured-image {
-    flex: 0 1 42%;
-    min-width: 0;
-}
-
-.featured-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 10px;
-}
-
-/* Mobile layout */
-
-@media (max-width: 700px) {
-    .project.featured-project {
-        flex-direction: column-reverse;
-        align-items: stretch;
-        gap: 20px;
-    }
-
-    .featured-image {
-        flex: 0 1 auto;
-        width: 100%;
-    }
-}
-
-
-/* Engineering Results Tables */
+/* ENGINEERING TABLES */
 
 .table-container {
     width: 100%;
     overflow-x: auto;
     margin: 25px 0;
-    border: 1px solid #e2e8f0;
-    border-radius: 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
 }
 
 .engineering-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 15px;
     text-align: center;
+    font-size: 14px;
     font-variant-numeric: tabular-nums;
 }
 
 .engineering-table thead {
-    background-color: #0f172a;
-    color: white;
+    background: var(--gold);
+    color: #171715;
 }
 
 .engineering-table th {
-    padding: 18px 15px;
-    font-weight: 600;
+    padding: 16px;
     white-space: nowrap;
 }
 
 .engineering-table td {
-    padding: 18px 15px;
-    border-bottom: 1px solid #e2e8f0;
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
+    color: var(--ivory);
 }
 
 .engineering-table th:first-child,
 .engineering-table td:first-child {
     text-align: left;
-    padding-left: 20px;
 }
 
 .engineering-table tbody tr:nth-child(even) {
-    background-color: #f5f7fa;
+    background: var(--surface-light);
 }
 
 .engineering-table tbody tr:hover {
-    background-color: #eef2ff;
-}
-
-.engineering-table td:first-child {
-    font-weight: 600;
+    background: #393226;
 }
 
 .engineering-table td:last-child {
-    font-weight: 700;
-    color: #1e3a8a;
+    color: var(--gold);
+    font-weight: 600;
 }
 
-.engineering-table tbody tr:last-child td {
-    border-bottom: none;
-}
-
-/* Battery Endurance Chart */
+/* BATTERY ENDURANCE CHART */
 
 .endurance-chart {
     margin: 30px 0;
@@ -428,32 +526,32 @@ main > h2:first-of-type {
 .endurance-label {
     display: flex;
     justify-content: space-between;
-    align-items: center;
     gap: 15px;
     margin-bottom: 10px;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 .endurance-label strong {
-    color: #0f172a;
+    color: var(--gold);
 }
 
 .bar-track {
     position: relative;
+    height: 25px;
     width: 100%;
-    height: 28px;
-    background-color: #e2e8f0;
-    border-radius: 6px;
+    background: #39362f;
+    border-radius: 3px;
     overflow: hidden;
 }
 
 .bar-fill {
     height: 100%;
-    background-color: #243b60;
-    border-radius: 6px;
+    background: linear-gradient(
+        90deg,
+        #947648,
+        #d5b681
+    );
 }
-
-/* Seven-minute requirement marker */
 
 .bar-track::after {
     content: "";
@@ -461,6 +559,93 @@ main > h2:first-of-type {
     left: 46.67%;
     top: 0;
     bottom: 0;
-    border-left: 2px dashed #d97706;
+    border-left: 2px dashed #fff2d9;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 45px 8%;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.footer-name {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--gold);
+    font-size: 25px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 15px 6%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    header {
+        padding: 65px 6%;
+    }
+
+    header h2 {
+        font-size: 22px;
+    }
+
+    .hero-tagline {
+        font-size: 27px;
+    }
+
+    main {
+        width: 90%;
+        margin: 35px auto;
+    }
+
+    .projects-grid,
+    .comparison-grid,
+    .glider-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .project.featured-project {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .featured-image {
+        flex-basis: auto;
+        width: 100%;
+    }
+
+    .result-card,
+    .about {
+        padding: 20px;
+    }
+
+    .tile-image {
+        height: 220px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition: none !important;
+    }
 }
 
