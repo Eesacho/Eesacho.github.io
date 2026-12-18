@@ -309,3 +309,46 @@ main > h2:first-of-type {
         font-size: 24px;
     }
 }
+
+/* Homepage featured project layout */
+
+.project.featured-project {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 30px;
+}
+
+.featured-content {
+    flex: 1 1 58%;
+    min-width: 0;
+}
+
+.featured-image {
+    flex: 0 1 42%;
+    min-width: 0;
+}
+
+.featured-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+    .project.featured-project {
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .featured-image {
+        flex: 0 1 auto;
+        width: 100%;
+    }
+}
