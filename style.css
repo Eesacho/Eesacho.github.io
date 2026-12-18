@@ -186,3 +186,22 @@ h2 {
         grid-template-columns: 1fr;
     }
 }
+
+/* Project skill tags */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 35px;
+}
+
+.project-tags span {
+    display: inline-block;
+    background-color: #e8eefc;
+    color: #253b80;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
