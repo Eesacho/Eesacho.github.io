@@ -9,17 +9,21 @@
 
     <title>N.I.G.E.L. UAS Project | Eesa Chohan</title>
 
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 
 <body>
 
 <header>
+
     <h1>N.I.G.E.L.</h1>
+
     <h2>Modular Sustainable UAS Design</h2>
+
     <p>
-        Project Management • FEA • Manufacturing • Flight Testing
+        Project Management • Python • FEA • Manufacturing • Flight Testing
     </p>
+
 </header>
 
 <main>
@@ -27,6 +31,9 @@
     <a href="index.html" class="project-link">
         &larr; Back to Portfolio
     </a>
+
+
+    <!-- PROJECT OVERVIEW -->
 
     <h2>Project Overview</h2>
 
@@ -51,18 +58,27 @@
         delivery of the design and testing milestones.
     </p>
 
-    <h2>Tools & Technologies</h2>
+
+    <!-- TOOLS AND TECHNOLOGIES -->
+
+    <h2>Tools &amp; Technologies</h2>
 
     <div class="project-tags">
         <span>Project Management</span>
         <span>Gantt Charts</span>
+        <span>Python</span>
+        <span>NumPy</span>
+        <span>Matplotlib</span>
         <span>CAD</span>
         <span>FEA</span>
         <span>Manufacturing</span>
         <span>Flight Testing</span>
     </div>
 
-    <h2>My Role: Project Management & Computational Modelling</h2>
+
+    <!-- PERSONAL CONTRIBUTION -->
+
+    <h2>My Role: Project Management &amp; Computational Modelling</h2>
 
     <p>
         I acted as Project Manager for a multidisciplinary
@@ -86,48 +102,52 @@
         timely arrival, allowing the demonstration to proceed.
     </p>
 
-<p>
-    Alongside my project management responsibilities,
-    I independently developed Python-based computational
-    models to investigate propulsion performance and
-    battery endurance.
-</p>
+    <p>
+        Alongside my project management responsibilities,
+        I independently developed Python-based computational
+        models to investigate propulsion performance and
+        battery endurance.
+    </p>
 
-<p>
-    Using NumPy and Matplotlib, I applied logarithmic
-    regression to motor performance data for five
-    propeller configurations, deriving power-law
-    relationships between thrust and electrical power
-    consumption.
-</p>
+    <p>
+        Using NumPy and Matplotlib, I applied logarithmic
+        regression to motor performance data for five
+        propeller configurations, deriving power-law
+        relationships between thrust and electrical power
+        consumption.
+    </p>
 
-<p>
-    I then developed an endurance prediction model
-    incorporating aircraft mass, battery capacity,
-    avionics power consumption, mission power
-    requirements and allowances for model uncertainty.
-    This enabled me to compare different battery
-    configurations against the seven-minute flight
-    endurance requirement.
-</p>
+    <p>
+        I then developed an endurance prediction model
+        incorporating aircraft mass, battery capacity,
+        avionics power consumption, mission power
+        requirements and allowances for model uncertainty.
+        This enabled me to compare different battery
+        configurations against the seven-minute flight
+        endurance requirement.
+    </p>
+
+
+    <!-- DESIGN DEVELOPMENT -->
 
     <h2>Design Development</h2>
 
-<div class="result-card">
+    <div class="result-card">
 
-    <h3>Final UAS CAD Model</h3>
+        <h3>Final UAS CAD Model</h3>
 
-    <img src="uas-cad.jpg"
-         alt="Final NIGEL quadcopter CAD model"
-         class="project-image">
+        <img src="uas-cad.jpg"
+             alt="Final NIGEL quadcopter CAD model"
+             class="project-image">
 
-    <p>
-        Digital model of the final modular quadcopter,
-        incorporating removable arms, integrated avionics
-        and a front-mounted camera.
-    </p>
+        <p>
+            Digital model of the final modular quadcopter,
+            incorporating removable arms, integrated avionics
+            and a front-mounted camera.
+        </p>
 
-</div>
+    </div>
+
 
     <div class="result-card">
 
@@ -151,6 +171,7 @@
 
     </div>
 
+
     <div class="result-card">
 
         <h3>Material Selection and Centre of Gravity</h3>
@@ -170,7 +191,10 @@
 
     </div>
 
-    <h2>Structural Analysis & Testing</h2>
+
+    <!-- STRUCTURAL ANALYSIS -->
+
+    <h2>Structural Analysis &amp; Testing</h2>
 
     <div class="glider-stats">
 
@@ -190,6 +214,7 @@
         </div>
 
     </div>
+
 
     <div class="result-card">
 
@@ -220,179 +245,282 @@
 
     </div>
 
-<div class="comparison-grid">
+
+    <div class="comparison-grid">
+
+        <div class="result-card">
+
+            <h3>Initial Structural Failure</h3>
+
+            <img src="uas-arm-failure.jpg"
+                 alt="Initial plywood arm failure"
+                 class="project-image">
+
+            <p>
+                The initial arm failed at approximately 35 N,
+                highlighting weaknesses around the fastening
+                holes and cut-out geometry.
+            </p>
+
+        </div>
+
+
+        <div class="result-card">
+
+            <h3>Structural Redesign</h3>
+
+            <img src="uas-arm-redesign.jpg"
+                 alt="Reinforced plywood arm design"
+                 class="project-image">
+
+            <p>
+                Bolt hole relocation, X-bracing and subsequent
+                geometry modifications improved structural
+                durability during physical testing.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- PROPULSION ANALYSIS -->
+
+    <h2>Propulsion &amp; Battery Endurance Analysis</h2>
+
+    <p>
+        I developed a Python-based computational model
+        to investigate the relationship between motor
+        thrust, electrical power consumption and battery
+        endurance. The objective was to support
+        propulsion component selection through numerical
+        modelling and quantitative performance analysis.
+    </p>
+
+    <div class="project-tags">
+        <span>Python</span>
+        <span>NumPy</span>
+        <span>Matplotlib</span>
+        <span>Numerical Modelling</span>
+        <span>Regression Analysis</span>
+    </div>
+
 
     <div class="result-card">
 
-        <h3>Initial Structural Failure</h3>
+        <h3>Power vs Thrust Modelling</h3>
 
-        <img src="uas-arm-failure.jpg"
-             alt="Initial plywood arm failure"
+        <img src="uas-power-thrust.png"
+             alt="Power versus thrust curves for five propeller configurations"
              class="project-image">
 
         <p>
-            The initial arm failed at approximately 35 N,
-            highlighting weaknesses around the fastening
-            holes and cut-out geometry.
+            I applied power-law regression to motor
+            performance data for five different propeller
+            configurations, using the relationship
+            P = kT<sup>n</sup>.
+        </p>
+
+        <p>
+            The fitted curves enabled electrical power
+            consumption to be estimated at different
+            thrust levels. The model was extrapolated into
+            the expected hovering range to support
+            battery endurance calculations.
+        </p>
+
+        <a href="https://github.com/Eesacho/Eesacho.github.io/blob/main/battery-calculations.py"
+           class="project-link"
+           target="_blank"
+           rel="noopener">
+            View Python Source Code &rarr;
+        </a>
+
+    </div>
+
+
+    <div class="result-card">
+
+        <h3>Battery Endurance Modelling</h3>
+
+        <p>
+            I evaluated four battery configurations using
+            estimated motor power consumption, battery capacity,
+            aircraft mass and avionics power requirements.
+            Additional allowances were included for increased
+            mission power consumption and model uncertainty.
+        </p>
+
+        <p>
+            The analysis investigated the trade-off between
+            increased battery capacity, additional aircraft mass
+            and predicted flight endurance.
+        </p>
+
+        <p>
+            These results were theoretical estimates rather than
+            experimentally verified flight durations. Extrapolation
+            beyond the available motor performance data introduced
+            additional uncertainty into the predictions.
         </p>
 
     </div>
 
+
+    <!-- BATTERY PERFORMANCE TABLE -->
+
     <div class="result-card">
 
-        <h3>Structural Redesign</h3>
-
-        <img src="uas-arm-redesign.jpg"
-             alt="Reinforced plywood arm design"
-             class="project-image">
+        <h3>Predicted Battery Performance</h3>
 
         <p>
-            Bolt hole relocation, X-bracing and subsequent
-            geometry modifications improved structural
-            durability during physical testing.
+            Modelling scenario based on an assumed aircraft
+            dry mass of 300 g.
+        </p>
+
+        <div class="table-container">
+
+            <table class="engineering-table">
+
+                <thead>
+
+                    <tr>
+                        <th>Battery</th>
+                        <th>All-up Mass (g)</th>
+                        <th>Current (A)</th>
+                        <th>Hover (min)</th>
+                        <th>Mission (min)</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>850 mAh GNB</td>
+                        <td>380</td>
+                        <td>4.1</td>
+                        <td>10.0</td>
+                        <td>7.4</td>
+                    </tr>
+
+                    <tr>
+                        <td>1300 mAh Tattu</td>
+                        <td>420</td>
+                        <td>4.7</td>
+                        <td>13.4</td>
+                        <td>9.91</td>
+                    </tr>
+
+                    <tr>
+                        <td>1550 mAh Tattu</td>
+                        <td>435</td>
+                        <td>4.9</td>
+                        <td>15.2</td>
+                        <td>11.2</td>
+                    </tr>
+
+                    <tr>
+                        <td>2200 mAh GNB</td>
+                        <td>478</td>
+                        <td>5.6</td>
+                        <td>18.9</td>
+                        <td>14.0</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- BATTERY ENDURANCE CHART -->
+
+        <h3>Predicted Mission Endurance</h3>
+
+        <div class="endurance-chart">
+
+            <div class="endurance-item">
+
+                <div class="endurance-label">
+                    <span>850 mAh GNB</span>
+                    <strong>7.4 min</strong>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-fill"
+                         style="width:49.33%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="endurance-item">
+
+                <div class="endurance-label">
+                    <span>1300 mAh Tattu</span>
+                    <strong>9.91 min</strong>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-fill"
+                         style="width:66.07%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="endurance-item">
+
+                <div class="endurance-label">
+                    <span>1550 mAh Tattu</span>
+                    <strong>11.2 min</strong>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-fill"
+                         style="width:74.67%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="endurance-item">
+
+                <div class="endurance-label">
+                    <span>2200 mAh GNB</span>
+                    <strong>14.0 min</strong>
+                </div>
+
+                <div class="bar-track">
+                    <div class="bar-fill"
+                         style="width:93.33%"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p>
+            The dashed orange line represents the seven-minute
+            mission endurance requirement. Predictions are based
+            on an assumed dry mass of 300 g.
+        </p>
+
+        <p>
+            All four battery configurations satisfied the
+            seven-minute mission requirement theoretically.
+            However, further experimental validation would
+            be required to confirm actual endurance.
         </p>
 
     </div>
 
-</div>
 
-<h2>Propulsion & Battery Endurance Analysis</h2>
+    <!-- FLIGHT TESTING -->
 
-
-<p>
-    I developed a Python-based computational model
-    to investigate the relationship between motor
-    thrust, electrical power consumption and battery
-    endurance. The objective was to support
-    propulsion component selection through numerical
-    modelling and quantitative performance analysis.
-</p>
-
-
-<div class="project-tags">
-    <span>Python</span>
-    <span>NumPy</span>
-    <span>Matplotlib</span>
-    <span>Numerical Modelling</span>
-    <span>Regression Analysis</span>
-</div>
-
-<div class="result-card">
-
-    <h3>Power vs Thrust Modelling</h3>
-
-    <img src="uas-power-thrust.png"
-         alt="Power versus thrust curves for five propeller configurations"
-         class="project-image">
-
-    <p>
-        Power-law regression was applied to motor performance
-        data for five different propeller configurations,
-        using the relationship P = kT<sup>n</sup>.
-    </p>
-
-    <p>
-        The fitted curves enabled electrical power consumption
-        to be estimated at different thrust levels. The model
-        was extrapolated into the expected hovering range
-        to support battery endurance calculations.
-    </p>
-
-</div>
-
-<div class="result-card">
-
-    <h3>Battery Endurance Modelling</h3>
-
-    <p>
-        Four battery configurations were evaluated using
-        estimated motor power consumption, battery capacity,
-        aircraft mass and avionics power requirements.
-        Additional allowances were included for increased
-        mission power consumption and model uncertainty.
-    </p>
-
-    <p>
-        The analysis investigated the trade-off between
-        increased battery capacity, additional aircraft mass
-        and predicted flight endurance.
-    </p>
-
-    <p>
-        These results were theoretical estimates rather than
-        experimentally verified flight durations. Extrapolation
-        beyond the available motor performance data introduced
-        additional uncertainty into the predictions.
-    </p>
-
-</div>
-
-<div class="result-card">
-
-    <h3>Predicted Battery Performance</h3>
-
-    <div class="table-container">
-
-        <table class="engineering-table">
-
-            <thead>
-                <tr>
-                    <th>Battery</th>
-                    <th>All-up Mass (g)</th>
-                    <th>Current (A)</th>
-                    <th>Hover (min)</th>
-                    <th>Mission (min)</th>
-                </tr>
-            </thead>
-
-            <tbody>
-                <tr>
-                    <td>850 mAh GNB</td>
-                    <td>380</td>
-                    <td>4.1</td>
-                    <td>10.0</td>
-                    <td>7.4</td>
-                </tr>
-
-                <tr>
-                    <td>1300 mAh Tattu</td>
-                    <td>420</td>
-                    <td>4.7</td>
-                    <td>13.4</td>
-                    <td>9.91</td>
-                </tr>
-
-                <tr>
-                    <td>1550 mAh Tattu</td>
-                    <td>435</td>
-                    <td>4.9</td>
-                    <td>15.2</td>
-                    <td>11.2</td>
-                </tr>
-
-                <tr>
-                    <td>2200 mAh GNB</td>
-                    <td>478</td>
-                    <td>5.6</td>
-                    <td>18.9</td>
-                    <td>14.0</td>
-                </tr>
-            </tbody>
-
-        </table>
-
-    </div>
-
-    <p>
-        All four battery configurations satisfied the
-        seven-minute mission requirement theoretically.
-        However, further experimental validation would
-        be required to confirm actual endurance.
-    </p>
-
-</div>
-
-    <h2>Flight Testing & Performance</h2>
+    <h2>Flight Testing &amp; Performance</h2>
 
     <p>
         The completed UAS underwent physical flight testing
@@ -408,6 +536,66 @@
         the final structure.
     </p>
 
+
+    <div class="comparison-grid">
+
+        <div class="result-card">
+
+            <h3>Controlled Net Testing</h3>
+
+            <img src="uas-net-test.jpg"
+                 alt="Quadcopter undergoing controlled net testing"
+                 class="project-image">
+
+            <p>
+                Controlled flight testing was conducted to
+                evaluate aircraft stability, systems integration
+                and flight performance.
+            </p>
+
+        </div>
+
+
+        <div class="result-card">
+
+            <h3>Final Demonstration</h3>
+
+            <img src="uas-demo.jpg"
+                 alt="Final UAS demonstration course"
+                 class="project-image">
+
+            <p>
+                The aircraft was evaluated through an obstacle
+                course designed to demonstrate its operational
+                capabilities and structural durability.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="result-card">
+
+        <h3>Flight Data &amp; Black Box Analysis</h3>
+
+        <img src="uas-flight-data.jpg"
+             alt="Flight footage alongside recorded black box data"
+             class="project-image">
+
+        <p>
+            Flight footage and recorded black box data
+            provided additional evidence of aircraft
+            performance during the demonstration.
+            These records supported the team's evaluation
+            of the completed UAS.
+        </p>
+
+    </div>
+
+
+    <!-- PERFORMANCE STATISTICS -->
+
     <div class="glider-stats">
 
         <div class="stat-card">
@@ -421,11 +609,12 @@
         </div>
 
         <div class="stat-card">
-            <h3>4-5 min</h3>
+            <h3>4–5 min</h3>
             <p>Demonstration Duration</p>
         </div>
 
     </div>
+
 
     <div class="result-card">
 
@@ -434,8 +623,8 @@
         <p>
             The project achieved improvements in modularity,
             durability and additive manufacturing efficiency.
-            Manufacturing time was reduced to 2 hours and
-            42 minutes.
+            Additive manufacturing time was approximately
+            halved to 2 hours and 42 minutes.
         </p>
 
         <p>
@@ -449,20 +638,24 @@
 
     </div>
 
-<div class="result-card">
 
-    <h3>Manufactured UAS Prototype</h3>
+    <div class="result-card">
 
-    <img src="uas-prototype.jpg"
-         alt="Completed NIGEL quadcopter"
-         class="project-image">
+        <h3>Manufactured UAS Prototype</h3>
 
-    <p>
-        The completed quadcopter following manufacturing,
-        assembly, systems integration and physical testing.
-    </p>
+        <img src="uas-prototype.jpg"
+             alt="Completed NIGEL quadcopter"
+             class="project-image">
 
-</div>
+        <p>
+            The completed quadcopter following manufacturing,
+            assembly, systems integration and physical testing.
+        </p>
+
+    </div>
+
+
+    <!-- KEY LEARNINGS -->
 
     <h2>Key Learnings</h2>
 
@@ -482,6 +675,14 @@
     </p>
 
     <p>
+        Developing the Python propulsion and endurance
+        models strengthened my understanding of numerical
+        modelling, regression analysis and the limitations
+        associated with extrapolating experimental data
+        beyond its measured range.
+    </p>
+
+    <p>
         From a project management perspective, I developed
         my understanding of coordinating multidisciplinary
         teams, maintaining accountability and responding
@@ -496,7 +697,15 @@
         flight control system.
     </p>
 
+
+    <a href="index.html" class="project-link">
+        &larr; Back to Portfolio
+    </a>
+
 </main>
+
+</body>
+</html>
 
 </body>
 </html>
