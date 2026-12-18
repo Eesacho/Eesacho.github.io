@@ -352,3 +352,37 @@ main > h2:first-of-type {
         width: 100%;
     }
 }
+
+/* Engineering Results Tables */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0;
+}
+
+.engineering-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    text-align: left;
+}
+
+.engineering-table th {
+    background-color: #0f172a;
+    color: white;
+    padding: 14px;
+}
+
+.engineering-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.engineering-table tbody tr:nth-child(even) {
+    background-color: #f5f7fa;
+}
+
+.engineering-table tbody tr:hover {
+    background-color: #eef2ff;
+}
