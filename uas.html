@@ -231,6 +231,138 @@
 
 </div>
 
+<h2>Propulsion & Battery Endurance Analysis</h2>
+
+<p>
+    Python was used to investigate the relationship between
+    motor thrust, electrical power consumption and battery
+    endurance, supporting the selection of suitable propulsion
+    components.
+</p>
+
+<div class="project-tags">
+    <span>Python</span>
+    <span>NumPy</span>
+    <span>Matplotlib</span>
+    <span>Numerical Modelling</span>
+    <span>Regression Analysis</span>
+</div>
+
+<div class="result-card">
+
+    <h3>Power vs Thrust Modelling</h3>
+
+    <img src="uas-power-thrust.png"
+         alt="Power versus thrust curves for five propeller configurations"
+         class="project-image">
+
+    <p>
+        Power-law regression was applied to motor performance
+        data for five different propeller configurations,
+        using the relationship P = kT<sup>n</sup>.
+    </p>
+
+    <p>
+        The fitted curves enabled electrical power consumption
+        to be estimated at different thrust levels. The model
+        was extrapolated into the expected hovering range
+        to support battery endurance calculations.
+    </p>
+
+</div>
+
+<div class="result-card">
+
+    <h3>Battery Endurance Modelling</h3>
+
+    <p>
+        Four battery configurations were evaluated using
+        estimated motor power consumption, battery capacity,
+        aircraft mass and avionics power requirements.
+        Additional allowances were included for increased
+        mission power consumption and model uncertainty.
+    </p>
+
+    <p>
+        The analysis investigated the trade-off between
+        increased battery capacity, additional aircraft mass
+        and predicted flight endurance.
+    </p>
+
+    <p>
+        These results were theoretical estimates rather than
+        experimentally verified flight durations. Extrapolation
+        beyond the available motor performance data introduced
+        additional uncertainty into the predictions.
+    </p>
+
+</div>
+
+<div class="result-card">
+
+    <h3>Predicted Battery Performance</h3>
+
+    <div class="table-container">
+
+        <table class="engineering-table">
+
+            <thead>
+                <tr>
+                    <th>Battery</th>
+                    <th>All-up Mass (g)</th>
+                    <th>Current (A)</th>
+                    <th>Hover (min)</th>
+                    <th>Mission (min)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>850 mAh GNB</td>
+                    <td>380</td>
+                    <td>4.1</td>
+                    <td>10.0</td>
+                    <td>7.4</td>
+                </tr>
+
+                <tr>
+                    <td>1300 mAh Tattu</td>
+                    <td>420</td>
+                    <td>4.7</td>
+                    <td>13.4</td>
+                    <td>9.91</td>
+                </tr>
+
+                <tr>
+                    <td>1550 mAh Tattu</td>
+                    <td>435</td>
+                    <td>4.9</td>
+                    <td>15.2</td>
+                    <td>11.2</td>
+                </tr>
+
+                <tr>
+                    <td>2200 mAh GNB</td>
+                    <td>478</td>
+                    <td>5.6</td>
+                    <td>18.9</td>
+                    <td>14.0</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p>
+        All four battery configurations satisfied the
+        seven-minute mission requirement theoretically.
+        However, further experimental validation would
+        be required to confirm actual endurance.
+    </p>
+
+</div>
+
     <h2>Flight Testing & Performance</h2>
 
     <p>
