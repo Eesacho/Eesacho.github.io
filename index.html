@@ -1,11 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <title>Engineering Portfolio</title>
+    <title>Eesa Chohan | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,22 +15,17 @@
 <body>
 
 <header>
-
     <h1>Eesa Chohan</h1>
-
     <h2>Aerospace Engineering Student</h2>
 
     <p>
         CFD • CAD • Programming • Aerodynamics
     </p>
-
 </header>
-
 
 <main>
 
     <section class="about">
-
         <h2>About Me</h2>
 
         <p>
@@ -40,37 +37,89 @@
             practical skills in CAD, simulation, numerical modelling
             and engineering problem-solving.
         </p>
-
     </section>
+
 
     <h2>Selected Projects</h2>
 
 
-    <div class="project">
+    <!-- CFD PROJECT -->
 
-        <h3>CFD & Airfoil Analysis</h3>
+    <div class="project featured-project">
 
-        <p>
-            Aerodynamic analysis using OpenFOAM and Python,
-            including computational fluid dynamics and numerical modelling.
-        </p>
-        <a href="cfd.html">View Project →</a>
+        <div class="featured-content">
+
+            <span class="project-label">
+                COMPUTATIONAL AERODYNAMICS
+            </span>
+
+            <h3>CFD & Airfoil Analysis</h3>
+
+            <p>
+                Investigating Joukowski aerofoil flow using
+                OpenFOAM RANS simulations, analytical potential
+                flow and physics-informed neural networks.
+            </p>
+
+            <div class="project-tags">
+                <span>OpenFOAM</span>
+                <span>Python</span>
+                <span>PyTorch</span>
+            </div>
+
+            <a href="cfd.html" class="project-link">
+                View Project &rarr;
+            </a>
+
+        </div>
+
+        <div class="featured-image">
+            <img src="openfoam-result.png"
+                 alt="OpenFOAM CFD simulation">
+        </div>
+
     </div>
 
 
-    <div class="project">
+    <!-- GLIDER PROJECT -->
 
-        <h3>Glider Design Project</h3>
+    <div class="project featured-project">
 
-        <p>
-            Aircraft design project involving Fusion 360,
-            ANSYS and aerodynamic analysis.
-        </p>
-<a href="glider.html" class="project-link">
-    View Project &rarr;
-</a>
+        <div class="featured-content">
+
+            <span class="project-label">
+                AIRCRAFT DESIGN
+            </span>
+
+            <h3>Around-the-Pole Glider</h3>
+
+            <p>
+                Design and development of a lightweight aircraft,
+                with primary responsibility for fuselage geometry,
+                CAD modelling and manufacturing preparation.
+            </p>
+
+            <div class="project-tags">
+                <span>CAD</span>
+                <span>Aerodynamics</span>
+                <span>Manufacturing</span>
+            </div>
+
+            <a href="glider.html" class="project-link">
+                View Project &rarr;
+            </a>
+
+        </div>
+
+        <div class="featured-image">
+            <img src="glider_final_cad_clean.png"
+                 alt="CAD model of Around-the-Pole Glider">
+        </div>
+
     </div>
 
+
+    <!-- PROGRAMMING PROJECTS -->
 
     <div class="project">
 
@@ -85,7 +134,5 @@
 
 </main>
 
-
 </body>
-
 </html>
