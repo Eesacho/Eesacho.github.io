@@ -1,155 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CFD & Airfoil Analysis | Eesa Chohan</title>
-    <link rel="stylesheet" href="style.css?v=5">
+    <title>CFD &amp; Aerofoil Analysis | Eesa Chohan</title>
+    
+    <link rel="stylesheet" href="style.css?v=6">
 </head>
-
 <body>
-
-<header>
-    <h1>CFD & Airfoil Analysis</h1>
-    <p>OpenFOAM • Python • PINNs • Aerodynamics</p>
-</header>
-
+<nav class="navbar" aria-label="Main navigation">
+    <a href="index.html#home" class="logo">EC.</a>
+    <div class="nav-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#engineering">Engineering</a>
+        <a href="index.html#about">About</a>
+        <a href="https://github.com/Eesacho" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</nav>
+<header><h1>CFD &amp; Aerofoil Analysis</h1><p>OpenFOAM • Python • PINNs • Aerodynamics</p></header>
 <main>
-
-    <a href="index.html">← Back to Portfolio</a>
-
-
-<h2>Project Overview</h2>
-
-<p>
-    This project models flow around a Joukowski aerofoil using three
-    complementary methods: a full OpenFOAM RANS simulation, an exact
-    analytical potential flow solution, and a physics informed neural
-    network (PINN) trained to reproduce that solution. The goal was
-    to test whether a PINN can act as a fast surrogate for CFD,
-    including whether it generalises to an angle of attack it was
-    never trained on, as a stepping stone toward ML-based
-    aerodynamic modelling.
-</p>
-
-
-
-<h2>Tools & Technologies</h2>
-
-<p>
-    OpenFOAM (incompressible RANS solver, Spalart-Allmaras turbulence model),
-    ParaView, Python, PyTorch (automatic differentiation for physics-informed
-    loss terms), NumPy, Matplotlib
-</p>
-
-
-
-
+<a href="index.html#engineering" class="project-link">&larr; Back to Portfolio</a><h2>Project Overview</h2>
+<p>This project models flow around a Joukowski aerofoil using three complementary methods: an OpenFOAM RANS simulation, an analytical potential-flow solution and a physics-informed neural network (PINN) trained to reproduce that solution. The aim was to investigate whether a PINN could serve as a fast surrogate for potential-flow modelling, including generalisation to an unseen angle of attack, as a step towards machine-learning-based aerodynamic modelling.</p>
+<h2>Tools &amp; Technologies</h2>
+<div class="project-tags"><span>OpenFOAM</span><span>ParaView</span><span>Python</span><span>PyTorch</span><span>NumPy</span><span>Matplotlib</span><span>PINNs</span><span>RANS</span><span>Spalart–Allmaras</span></div>
 <h2>What I Did</h2>
-
-<p>
-    I set up and ran a 2D RANS simulation of flow over the aerofoil
-    in OpenFOAM, including mesh generation, boundary condition
-    specification and residual convergence checks. Separately, I
-    derived an exact analytical solution for potential flow around
-    the Joukowski aerofoil using conformal mapping, providing a
-    ground truth that could be sampled anywhere in the flow field
-    without meshing. I then developed a PINN to predict velocity
-    potential as a function of position and angle of attack, with
-    velocity recovered through automatic differentiation so the
-    predicted flow is incompressible by construction. The network
-    was trained on angles of attack of -5°, 0°, 5°, 10° and 15°,
-    and evaluated on a held-out angle of 8° that it never saw during
-    training, to assess whether it had learned the underlying physics
-    rather than memorised the training data. The held-out prediction
-    achieved a relative error of approximately 23%, which was used
-    to identify where the model performs least accurately (close
-    to the aerofoil surface) and to inform directions for further
-    improvement.
-</p>
-
-
-
-
-<h2>Results & Analysis</h2>
-
-<section class="results-section">
-
-    <div class="result-card">
-        <h3>OpenFOAM RANS Simulation</h3>
-
-        <img src="openfoam-result.png"
-             alt="OpenFOAM CFD velocity field"
-             class="project-image">
-
-        <p>
-            Velocity magnitude contours showing flow behaviour
-            and wake development around the aerofoil.
-        </p>
-    </div>
-
-    <h3>Analytical Solution vs PINN Prediction</h3>
-
-    <div class="comparison-grid">
-
-        <div class="result-card">
-            <h4>Analytical Solution</h4>
-
-            <img src="analytic-speed-field.png"
-                 alt="Analytical velocity field"
-                 class="project-image">
-
-            <p>Analytical reference flow field.</p>
-        </div>
-
-        <div class="result-card">
-            <h4>PINN Prediction</h4>
-
-            <img src="pinn-prediction.png"
-                 alt="PINN predicted velocity field"
-                 class="project-image">
-
-            <p>PINN prediction at the held-out 8° angle.</p>
-        </div>
-
-    </div>
-
-    <div class="result-card">
-        <h3>Absolute Error</h3>
-
-        <img src="absolute-error.png"
-             alt="Absolute error between analytical and predicted fields"
-             class="project-image">
-
-        <p>
-            The held-out PINN prediction achieved approximately
-            23% relative error. The largest discrepancies were
-            observed near the aerofoil surface.
-        </p>
-    </div>
-
-</section>
-
-
-
-<h2>Key Learnings</h2>
-
-<p>
-    This project deepened my understanding of computational
-    aerodynamics, from mesh generation and convergence behaviour
-    in OpenFOAM to the assumptions underlying potential-flow
-    theory. Building the PINN gave me a concrete sense of how
-    physics-informed losses can be used to constrain a network’s
-    predictions, and the 23% held-out error was a useful lesson
-    in where that approach currently falls short, particularly
-    near the aerofoil surface where velocity gradients are
-    steepest. It also clarified the gap between this inviscid,
-    2D formulation and the viscous, turbulent, 3D flows relevant
-    to real aerodynamic design, which is the natural next step
-    for this work.
-</p>
-
+<p>I set up and ran a 2D RANS simulation in OpenFOAM, including mesh generation, boundary conditions and residual convergence checks. Separately, I derived an analytical potential-flow solution using conformal mapping, providing a reference that could be sampled without meshing. I developed a PINN to predict velocity potential as a function of position and angle of attack. Velocity was recovered through automatic differentiation, giving an irrotational field for a sufficiently smooth potential. Incompressibility additionally requires the potential to satisfy Laplace’s equation; it is not guaranteed by the potential representation alone.</p>
+<p>The network was trained on angles of attack of −5°, 0°, 5°, 10° and 15° and evaluated at a held-out angle of 8°. The held-out prediction achieved approximately 23% relative error, with larger discrepancies near the aerofoil surface.</p>
+<h2>Results &amp; Analysis</h2>
+<section class="results-section"><div class="result-card">
+<h3>OpenFOAM RANS Simulation</h3>
+<img src="openfoam-result.png" alt="OpenFOAM CFD velocity field" class="project-image" loading="lazy">
+<p>Velocity magnitude contours illustrating flow behaviour and wake development around the aerofoil.</p>
+</div>
+<h3>Analytical Solution vs PINN Prediction</h3><div class="comparison-grid">
+<div class="result-card">
+<h3>Analytical Solution</h3>
+<img src="analytic-speed-field.png" alt="Analytical velocity field" class="project-image" loading="lazy">
+<p>Analytical reference flow field.</p>
+</div>
+<div class="result-card">
+<h3>PINN Prediction</h3>
+<img src="pinn-prediction.png" alt="PINN predicted velocity field" class="project-image" loading="lazy">
+<p>PINN prediction at the held-out 8° angle.</p>
+</div>
+</div>
+<div class="result-card">
+<h3>Absolute Error</h3>
+<img src="absolute-error.png" alt="Absolute error between analytical and predicted fields" class="project-image" loading="lazy">
+<p>The held-out prediction achieved approximately 23% relative error. The largest discrepancies were observed near the aerofoil surface.</p>
+</div>
+</section><h2>Key Learnings</h2>
+<p>This project developed my understanding of computational aerodynamics, mesh generation, convergence behaviour and potential-flow assumptions. Building the PINN demonstrated the role of physics-informed losses and the limitations of the approach near the aerofoil surface, where velocity gradients are steep. It also highlighted the distinction between an inviscid two-dimensional formulation and the viscous, turbulent, three-dimensional flows relevant to real aerodynamic design.</p>
+<a href="index.html#engineering" class="project-link">&larr; Back to Portfolio</a>
 </main>
 
 </body>
