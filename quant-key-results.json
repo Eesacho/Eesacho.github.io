@@ -1,0 +1,78 @@
+{
+  "original_sr_rules_intraday_net": {
+    "SPY": {
+      "trades": 11830,
+      "gross_R": 0.017,
+      "net_R": -0.055,
+      "t_net": -4.8
+    },
+    "QQQ": {
+      "trades": 15042,
+      "gross_R": -0.005,
+      "net_R": -0.082,
+      "t_net": -8.0
+    }
+  },
+  "long_breakout": {
+    "walk_forward_2019_2024": {
+      "SPY": {
+        "trades": 1200,
+        "net_R": 0.087,
+        "t": 2.03,
+        "random_entry_p": 0.03
+      },
+      "QQQ": {
+        "trades": 1665,
+        "net_R": 0.066,
+        "t": 2.04,
+        "random_entry_p": 0.03
+      }
+    },
+    "holdout_2025_2026": {
+      "SPY": {
+        "trades": 302,
+        "net_R": -0.049,
+        "random_entry_p": 0.53
+      },
+      "QQQ": {
+        "trades": 418,
+        "net_R": -0.025,
+        "random_entry_p": 0.25
+      }
+    }
+  },
+  "portfolio_1988_2026": {
+    "10pct_limit": {
+      "scale": 0.52,
+      "cagr": 0.051,
+      "excess": 0.021,
+      "sharpe": 0.47,
+      "max_dd": 0.083
+    },
+    "15pct_limit": {
+      "scale": 0.73,
+      "cagr": 0.058,
+      "excess": 0.029,
+      "sharpe": 0.47,
+      "max_dd": 0.119
+    },
+    "20pct_limit": {
+      "scale": 0.94,
+      "cagr": 0.066,
+      "excess": 0.037,
+      "sharpe": 0.47,
+      "max_dd": 0.156
+    },
+    "sp500_buy_hold": {
+      "cagr": 0.114,
+      "excess": 0.089,
+      "sharpe": 0.61,
+      "max_dd": 0.508
+    }
+  },
+  "trend_alone_1988_2026": {
+    "sharpe": 0.14,
+    "t": 0.86,
+    "corr_with_sp500": -0.05
+  }
+}
