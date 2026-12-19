@@ -1,13 +1,13 @@
 {
   "original_sr_rules_intraday_net": {
     "SPY": {
-      "trades": 11830,
+      "trades": 10748,
       "gross_R": 0.017,
       "net_R": -0.055,
       "t_net": -4.8
     },
     "QQQ": {
-      "trades": 15042,
+      "trades": 13642,
       "gross_R": -0.005,
       "net_R": -0.082,
       "t_net": -8.0
