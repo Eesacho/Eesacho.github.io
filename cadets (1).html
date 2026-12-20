@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAF Air Cadets | Eesa Chohan</title>
+<meta name="description" content="Eesa Chohan's RAF Air Cadets journey at 241 Squadron: leadership, national competitions, qualifications, aviation and community service.">
+<link rel="stylesheet" href="style.css?v=6">
+<style>
+/* Cadet-page refinements — scoped to this page, with no shared CSS changes. */
+.cadet-page { --background:#171715; --surface:#24231f; --surface-light:#2d2b26; --gold:#d5b681; --ivory:#f4e9d7; --muted:#b8b2a9; --border:#403b32; margin:0; background:var(--background); color:var(--ivory); font-family:'DM Sans',Arial,sans-serif; line-height:1.7; }
+.cadet-page * { box-sizing:border-box; }
+.cadet-page a { color:var(--gold); }
+.cadet-page .navbar { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:18px 8%; background:var(--background); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
+.cadet-page .logo { font:600 28px 'Playfair Display',Georgia,serif; text-decoration:none; }
+.cadet-page .nav-links { display:flex; flex-wrap:wrap; gap:24px; }
+.cadet-page .nav-links a { color:var(--muted); text-decoration:none; text-transform:uppercase; font-size:11px; letter-spacing:1.6px; }
+.cadet-page .nav-links a[aria-current], .cadet-page a:hover { color:var(--gold); }
+.cadet-page .cadet-hero { padding:76px max(7.5%, calc((100% - 1200px)/2)) 56px; background:radial-gradient(ellipse at 95% 0%,#352b20 0%,transparent 58%),var(--background); border-bottom:1px solid var(--border); }
+.cadet-page .cadet-hero h1 { font:500 clamp(48px,7vw,86px)/1.04 'Playfair Display',Georgia,serif; letter-spacing:-.035em; margin:18px 0 20px; max-width:900px; }
+.cadet-page .eyebrow { color:var(--gold); font-size:11px; text-transform:uppercase; letter-spacing:2.4px; font-weight:600; margin:0 0 12px; }
+.cadet-page .hero-subtitle { color:var(--gold); font-size:clamp(18px,2.5vw,25px); margin:0 0 12px; }
+.cadet-page .hero-description { font-size:17px; line-height:1.8; color:var(--muted); max-width:720px; margin:0; }
+.cadet-page .hero-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin:38px 0 0; max-width:1100px; border:1px solid var(--border); background:rgba(36,35,31,.7); }
+.cadet-page .hero-facts > div { padding:21px 22px; border-right:1px solid var(--border); }
+.cadet-page .hero-facts > div:last-child { border-right:0; }
+.cadet-page .hero-facts strong { display:block; font:500 clamp(25px,3.4vw,38px)/1.15 'Playfair Display',Georgia,serif; color:var(--gold); margin-bottom:8px; }
+.cadet-page .hero-facts span { display:block; font-size:13px; color:var(--muted); line-height:1.45; }
+.cadet-page .cadet-main { width:85%; max-width:1200px; margin:54px auto 70px; display:grid; grid-template-columns:205px minmax(0,1fr); gap:48px; align-items:start; }
+.cadet-page .contents { position:sticky; top:100px; border-left:1px solid var(--border); padding:0 0 0 19px; }
+.cadet-page .contents p { margin:0 0 12px; font-size:11px; text-transform:uppercase; letter-spacing:2px; color:var(--gold); }
+.cadet-page .contents a { text-decoration:none; display:block; font-size:13px; color:var(--muted); padding:5px 0; line-height:1.5; }
+.cadet-page .contents a:hover,.cadet-page .contents a:focus-visible { color:var(--gold); }
+.cadet-page .cadet-content { min-width:0; }
+.cadet-page .cadet-section { margin:0 0 54px; scroll-margin-top:105px; }
+.cadet-page h2 { font:500 clamp(27px,3.2vw,37px)/1.2 'Playfair Display',Georgia,serif; margin:0 0 22px; color:var(--ivory); border-bottom:1px solid var(--border); padding-bottom:14px; }
+.cadet-page h3 { font:500 23px/1.3 'Playfair Display',Georgia,serif; color:var(--ivory); margin:0 0 10px; }
+.cadet-page h4 { font-size:15px; margin:0 0 7px; color:var(--ivory); }
+.cadet-page .cadet-content p, .cadet-page .cadet-content li { font-size:15px; line-height:1.8; color:var(--muted); }
+.cadet-page .cadet-content p { margin:0 0 15px; }
+.cadet-page .cadet-content p:last-child { margin-bottom:0; }
+.cadet-page .panel { background:var(--surface); border:1px solid var(--border); border-radius:4px; padding:25px; margin:0 0 18px; min-width:0; }
+.cadet-page .panel:last-child { margin-bottom:0; }
+.cadet-page .panel-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:18px 0; }
+.cadet-page .panel-grid > .panel { margin:0; }
+.cadet-page .date { display:block; color:var(--gold); font-size:12px; letter-spacing:.6px; margin-bottom:9px; }
+.cadet-page .metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:18px 0; }
+.cadet-page .metric { background:var(--background); border:1px solid var(--border); border-top:2px solid var(--gold); padding:14px; }
+.cadet-page .metric b { display:block; font:500 29px/1.15 'Playfair Display',Georgia,serif; color:var(--gold); margin-bottom:6px; overflow-wrap:anywhere; }
+.cadet-page .metric span { display:block; font-size:12px; line-height:1.45; color:var(--muted); }
+.cadet-page .timeline { list-style:none; padding:0; margin:0; border-left:1px solid var(--border); }
+.cadet-page .timeline > li { position:relative; padding:0 0 23px 25px; margin-left:0; }
+.cadet-page .timeline > li:last-child { padding-bottom:0; }
+.cadet-page .timeline > li::before { content:''; width:9px; height:9px; background:var(--gold); border:3px solid var(--background); border-radius:50%; position:absolute; left:-8px; top:6px; }
+.cadet-page .timeline h3 { font-size:21px; }
+.cadet-page .timeline p { margin:0; }
+.cadet-page .tags { display:flex; flex-wrap:wrap; gap:7px; list-style:none; padding:0; margin:15px 0 0; }
+.cadet-page .tags li { border:1px solid #514738; background:#302b23; color:var(--gold); border-radius:3px; padding:4px 10px; font-size:12px; line-height:1.5; }
+.cadet-page .win-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; padding:0; margin:18px 0; list-style:none; }
+.cadet-page .win-list li { background:var(--background); border:1px solid var(--border); padding:13px; font-size:13px; line-height:1.5; }
+.cadet-page .win-list strong { display:block; color:var(--gold); font-size:17px; margin:4px 0; }
+.cadet-page blockquote { border-left:2px solid var(--gold); background:#2c2820; margin:20px 0 0; padding:20px 23px; }
+.cadet-page .cadet-content blockquote p { color:var(--ivory); font:400 19px/1.6 'Playfair Display',Georgia,serif; margin:0 0 10px; }
+.cadet-page blockquote cite { display:block; font-style:normal; color:var(--muted); font-size:12px; }
+.cadet-page .clean-list { margin:10px 0 0; padding-left:19px; }
+.cadet-page .clean-list li { margin:4px 0; }
+.cadet-page .award-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.cadet-page .award { border:1px solid var(--border); border-left:2px solid var(--gold); background:var(--surface); padding:17px 19px; }
+.cadet-page .award h3 { font-size:19px; margin:0 0 6px; }
+.cadet-page .award p { font-size:13px; margin:0; }
+.cadet-page .qualification { display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; margin:0 0 12px; }
+.cadet-page .qualification:last-child { margin-bottom:0; }
+.cadet-page .qualification b { font-size:14px; color:var(--ivory); }
+.cadet-page .qualification span { font-size:12px; color:var(--gold); }
+.cadet-page .reflection { padding:28px; background:var(--surface); border-left:2px solid var(--gold); }
+.cadet-page .back { display:inline-block; text-decoration:none; border:1px solid var(--gold); padding:11px 19px; font-size:13px; }
+.cadet-page .back:hover { background:var(--gold); color:var(--background); }
+.cadet-page footer { padding:36px 8%; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+.cadet-page .footer-name { font:500 25px 'Playfair Display',Georgia,serif; color:var(--gold); }
+.cadet-page a:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
+@media(max-width:950px) {
+ .cadet-page .cadet-main { width:88%; grid-template-columns:165px minmax(0,1fr); gap:26px; }
+ .cadet-page .nav-links { gap:14px; }
+ .cadet-page .hero-facts > div { padding:16px; }
+}
+@media(max-width:740px) {
+ .cadet-page .navbar { padding:12px 5%; gap:8px 18px; flex-wrap:wrap; }
+ .cadet-page .nav-links { gap:8px 14px; }
+ .cadet-page .nav-links a { font-size:10px; letter-spacing:.8px; }
+ .cadet-page .cadet-hero { padding:45px 6% 34px; }
+ .cadet-page .hero-facts { grid-template-columns:repeat(2,minmax(0,1fr)); margin-top:25px; }
+ .cadet-page .hero-facts > div:nth-child(2) { border-right:0; }
+ .cadet-page .hero-facts > div:nth-child(-n+2) { border-bottom:1px solid var(--border); }
+ .cadet-page .cadet-main { display:block; width:90%; margin:30px auto 44px; }
+ .cadet-page .contents { position:static; padding:15px; background:var(--surface); border:1px solid var(--border); display:flex; flex-wrap:wrap; gap:4px 15px; margin-bottom:30px; }
+ .cadet-page .contents p { width:100%; margin:0; }
+ .cadet-page .contents a { font-size:12px; }
+ .cadet-page .cadet-section { margin-bottom:38px; scroll-margin-top:125px; }
+ .cadet-page .panel { padding:18px; }
+ .cadet-page .panel-grid { grid-template-columns:1fr; gap:12px; }
+ .cadet-page .metrics { gap:7px; }
+ .cadet-page .metric { padding:10px; }
+ .cadet-page .metric b { font-size:23px; }
+ .cadet-page .reflection { padding:20px; }
+}
+@media(max-width:380px) { .cadet-page .award-list,.cadet-page .win-list { grid-template-columns:1fr; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body class="cadet-page">
+<nav class="navbar" aria-label="Main navigation">
+<a href="index.html#home" class="logo">EC.</a>
+<div class="nav-links">
+<a href="index.html#home">Home</a><a href="index.html#engineering">Engineering</a><a href="index.html#quantitative">Quantitative</a><a href="index.html#leadership" aria-current="page">Leadership</a><a href="index.html#about">About</a><a href="https://github.com/Eesacho" target="_blank" rel="noopener">GitHub</a>
+</div>
+</nav>
+<header class="cadet-hero">
+<p class="eyebrow">Royal Air Force Air Cadets · 241 Squadron</p>
+<h1>Leadership through service.</h1>
+<p class="hero-subtitle">From Cadet to Flight Sergeant</p>
+<p class="hero-description">My journey through 241 (Wanstead &amp; Woodford) Squadron, encompassing leadership, competitive achievement, training, aviation and community service.</p>
+<div class="hero-facts" aria-label="Key achievements">
+<div><strong>3×</strong><span>McGrath competition victories</span></div>
+<div><strong>4th / 35</strong><span>Inness Sword overall placement</span></div>
+<div><strong>2×</strong><span>Cadet 50 national recognition</span></div>
+<div><strong>£2,000+</strong><span>Royal British Legion fundraising supported</span></div>
+</div>
+</header>
+<main class="cadet-main">
+<nav class="contents" aria-label="On this page">
+<p>On this page</p>
+<a href="#overview">My journey</a>
+<a href="#progression">Rank progression</a>
+<a href="#competitions">Competitions</a>
+<a href="#command">Flight command</a>
+<a href="#digital">Digital initiative</a>
+<a href="#band">Squadron band</a>
+<a href="#shooting">Target shooting</a>
+<a href="#adventure">Duke of Edinburgh</a>
+<a href="#aviation">Aviation</a>
+<a href="#community">Community service</a>
+<a href="#qualifications">Qualifications</a>
+<a href="#awards">Awards</a>
+<a href="#reflection">Reflection</a>
+</nav>
+<div class="cadet-content">
+<section class="cadet-section" id="overview">
+<h2>Where it began</h2>
+<p>I joined 241 Squadron in 2021 because of my interest in mathematics, physics, aircraft and astronomy. My sister was already a cadet, and hearing about her experiences encouraged me to get involved. What began as an opportunity to explore aviation became a journey of personal development, leadership and service.</p>
+<p>Over time, I progressed to Flight Sergeant, taking on responsibilities across section leadership, flight command, specialist training and squadron-wide management.</p>
+</section>
+<section class="cadet-section" id="progression">
+<h2>Rank &amp; leadership progression</h2>
+<ol class="timeline">
+<li><span class="date">2 June 2021 · Enrolled 29 November 2021</span><h3>Cadet</h3><p>Built experience across training and competitions, including leading a winning McGrath team before becoming an NCO.</p></li>
+<li><span class="date">14 December 2023</span><h3>Corporal</h3><p>Appointed No. 1 Section Commander, then Second in Command (2IC) of 1 Flight and later 2 Flight.</p></li>
+<li><span class="date">16 September 2024</span><h3>Sergeant</h3><p>Continued as 2IC of 2 Flight before becoming its Flight Commander, leading the flight to victory in the Interflight Competition.</p></li>
+<li><span class="date">20 February 2025</span><h3>Flight Sergeant</h3><p>Reached Flight Sergeant approximately 14 months after becoming an NCO. Held responsibility for 2 Flight and the squadron band, and led the Inness Sword team.</p></li>
+<li><span class="date">Subsequent appointment</span><h3>2IC, NCO and Section Commander Team</h3><p>Supported oversight of the wider squadron, including developing a squadron-wide attendance management system.</p></li>
+</ol>
+</section>
+<section class="cadet-section" id="competitions">
+<h2>Competitive leadership</h2>
+<article class="panel">
+<span class="date">2022 · 2023 · 2024</span>
+<h3>McGrath Competition</h3>
+<p>An annual inter-section competition at 241 Squadron named in honour of Warrant Officer Norman McGrath, a Second World War veteran who served the squadron for over 50 years.</p>
+<ol class="win-list">
+<li><span>30 April 2022</span><strong>1st place</strong>Team member · Cadet</li>
+<li><span>29 April 2023</span><strong>1st place</strong>Team leader · Cadet</li>
+<li><span>20 April 2024</span><strong>1st place</strong>Team leader · Corporal</li>
+</ol>
+<p>When a section commander became unavailable in 2023, I proactively put myself forward, explaining why I was suitable to lead the team. Following my selection, I developed a month-long structured training programme for eight cadets including myself, tailored to the individuals' weaknesses across the eight competitive stands.</p>
+<p>Our team was relatively inexperienced compared with the other seven sections. To maintain motivation, I introduced small rewards such as sweets and chocolates and organised group bonding activities outside training. We achieved first place in archery and shooting, placed highly across the other stands and secured overall victory.</p>
+<p>I became only the second cadet in the history of the competition to lead a winning team whilst holding the rank of Cadet. I returned as a Corporal in April 2024 and successfully led the team to another victory.</p>
+<ul class="tags" aria-label="Competition disciplines"><li>Drill</li><li>Log run</li><li>Leadership</li><li>First aid</li><li>Escape room</li><li>Archery</li><li>Air rifle</li><li>General service knowledge and observation</li></ul>
+<blockquote><p>“The second cadet in the history of the competition to have won the McGrath trophy.”</p><cite>241 Squadron competition announcement, 2023</cite></blockquote>
+</article>
+<article class="panel">
+<span class="date">26 April 2025 · Wing competition</span>
+<h3>Inness Sword</h3>
+<div class="metrics"><div class="metric"><b>4th / 35</b><span>Overall placement</span></div><div class="metric"><b>3 months</b><span>Team preparation</span></div><div class="metric"><b>12 → 7</b><span>Cadets trained and selected, plus myself</span></div></div>
+<p>As Flight Sergeant, I successfully applied to lead the squadron's Inness Sword team. I initially selected 12 cadets and trained them for approximately three months, narrowing the team to seven cadets on the final parade night before the competition, forming an eight-person team including myself.</p>
+<p>I designed a structured training programme and arranged specialist instruction from qualified personnel. The main challenge was balancing competition preparation with existing squadron commitments. I coordinated with staff to develop training schedules and organised sessions outside normal parade hours so the cadets could meet both sets of requirements.</p>
+<h4>Individual stand victories</h4>
+<ul class="win-list"><li><strong>1st place</strong>Observation</li><li><strong>1st place</strong>Construction</li><li><strong>1st place</strong>Leadership</li></ul>
+<p>The team placed fourth out of 35 competing squadrons across nine disciplines.</p>
+<ul class="tags" aria-label="Competition disciplines"><li>Escape room</li><li>First aid</li><li>Leadership</li><li>Log pull</li><li>Observation</li><li>Drill</li><li>Construction</li><li>Archery</li><li>Shooting</li></ul>
+</article>
+<article class="panel">
+<h3>Interflight Competition</h3>
+<p>As 2 Flight Commander, I led the flight to victory in the squadron's Interflight Competition, which assessed drill, shooting, poppy collecting, first aid and attendance.</p>
+</article>
+</section>
+<section class="cadet-section" id="command">
+<h2>Flight command &amp; mentoring</h2>
+<div class="metrics"><div class="metric"><b>~35</b><span>Cadets under command</span></div><div class="metric"><b>5</b><span>NCOs under command</span></div><div class="metric"><b>4</b><span>Sections managed</span></div></div>
+<p>As 2 Flight Commander, I was responsible for cadet appraisals, appointing section commanders and a 2IC, and managing discipline. I organised lessons, structured training programmes and flight activities, delegating duties through the NCO structure.</p>
+<div class="panel-grid">
+<article class="panel"><h3>Developing future NCOs</h3><p>I personally mentored cadets with leadership potential, helping them develop their confidence and work towards becoming NCOs.</p></article>
+<article class="panel"><h3>Maintaining standards</h3><p>I introduced a structured sanctions procedure, recording disciplinary matters and restricting participation in selected events where appropriate.</p></article>
+</div>
+</section>
+<section class="cadet-section" id="digital">
+<h2>Squadron-wide attendance management</h2>
+<article class="panel">
+<span class="date">2IC, NCO and Section Commander Team</span>
+<div class="metrics"><div class="metric"><b>~100</b><span>Cadets monitored</span></div><div class="metric"><b>Automated</b><span>Attendance percentages and trends</span></div><div class="metric"><b>All</b><span>Flight commanders and staff used the system</span></div></div>
+<p>Following my time as Flight Commander, I independently developed spreadsheets to track attendance across the entire squadron. The system automatically calculated attendance percentages and identified trends. I produced reports for flight commanders, and the spreadsheets were used by both the flight commanders and staff team.</p>
+<p>This provided a practical opportunity to apply analytical skills to an organisation-wide management challenge.</p>
+</article>
+</section>
+<section class="cadet-section" id="band">
+<h2>Squadron band</h2>
+<div class="panel-grid">
+<article class="panel"><span class="date">IC Squadron Band</span><h3>Approximately 12 instrumentalists</h3><p>I recruited new bell lyre players and coordinated band preparation, ensuring cadets were ready to perform at major events. I also performed as a bell lyre instrumentalist and achieved the Bronze Instrumentalist qualification.</p></article>
+<article class="panel"><h3>Selected performances</h3><ul class="clean-list"><li>Remembrance parades, Loughton</li><li>Jack Petchey ceremony, South Kensington</li><li>Care home, Chigwell</li><li>Raytheon's offices near Harlow</li><li>Squadron presentation evenings attended by VIPs</li></ul></article>
+</div>
+</section>
+<section class="cadet-section" id="shooting">
+<h2>Competitive target shooting</h2>
+<div class="metrics"><div class="metric"><b>25th</b><span>National CISSAM placement</span></div><div class="metric"><b>2×</b><span>Cadet 50 · 2023 and 2024</span></div><div class="metric"><b>Gold</b><span>Shooting badge</span></div></div>
+<p>My interest in competitive target shooting began as a cadet. I progressed through the shooting qualifications and competed at the Cadet Inter-Service Skill at Arms Meeting (CISSAM), achieving national Cadet 50 recognition in both 2023 and 2024, including a 25th-place national finish across participating cadet organisations.</p>
+<p>I also earned a Commonwealth Match D medallion in 2023–2024 through the Council for Cadet Rifle Shooting. Using my Method of Instruction qualification, I delivered classroom-based instruction to new recruits and shooting team members.</p>
+</section>
+<section class="cadet-section" id="adventure">
+<h2>Adventure &amp; resilience</h2>
+<article class="panel">
+<h3>Gold Duke of Edinburgh's Award</h3>
+<div class="metrics"><div class="metric"><b>5</b><span>Expedition team members</span></div><div class="metric"><b>20 min</b><span>5 km physical activity goal</span></div><div class="metric"><b>Gold</b><span>Award achieved March 2025</span></div></div>
+<p>After completing Bronze and Silver, I undertook the Gold Award. Our practice expedition took place in Snowdonia and our assessed expedition in the Lake District. I took responsibility for helping navigate difficult terrain and motivating the five-person team to keep going. We also successfully completed our informal challenge of keeping an egg intact throughout the expedition.</p>
+<div class="panel-grid">
+<div><h4>Skill</h4><p>Competitive target shooting.</p></div><div><h4>Volunteering</h4><p>Royal British Legion Poppy Appeal.</p></div>
+<div><h4>Physical</h4><p>Running 5 km in 20 minutes.</p></div><div><h4>Residential</h4><p>A week at Okehampton Camp, including gill scrambling and gaining the Road Marching Team Leader qualification.</p></div>
+</div>
+</article>
+<div class="panel-grid">
+<article class="panel"><h3>Road marching</h3><p>Silver Road Marching and Road Marching Team Leader (RMTL) qualification.</p></article>
+<article class="panel"><h3>Training camps</h3><p>Attended Crowborough Training Camp, Okehampton Camp and visits to military barracks, building teamwork and resilience in unfamiliar environments. I also represented the squadron at Wing Field Day and cross-country competitions.</p></article>
+</div>
+</section>
+<section class="cadet-section" id="aviation">
+<h2>Aviation &amp; aerospace</h2>
+<p>Air experience flying, including an opportunity to take control of an aircraft under supervision, and flight simulator sessions gave me first-hand exposure to aviation. Visits to RAF Cranwell, RAF Northolt and RAF Benson further reinforced my interest in aircraft and aerospace engineering.</p>
+<p>These experiences helped shape my decision to study Aerospace Engineering at the University of Sheffield.</p>
+<div class="panel"><h3>Aircraft knowledge</h3><p>Through the cadet classification and aviation training programmes, I developed my understanding of aircraft principles, including gliding aerodynamics, stability and flight controls.</p></div>
+</section>
+<section class="cadet-section" id="community">
+<h2>Community service</h2>
+<article class="panel">
+<div class="metrics"><div class="metric"><b>£2,000+</b><span>Royal British Legion fundraising supported</span></div></div>
+<p>I regularly volunteered with the Royal British Legion through its annual Poppy Appeal, helping raise over £2,000 in support of the Armed Forces community. This also formed part of my Gold Duke of Edinburgh's Award.</p>
+<h4>Public engagements</h4>
+<ul class="clean-list"><li>Remembrance parades in Loughton</li><li>National Armed Forces Day parade at Ilford Town Hall</li><li>Royal Society of St George parade in Whitehall</li><li>Livery Company annual dinners</li></ul>
+</article>
+</section>
+<section class="cadet-section" id="qualifications">
+<h2>Training &amp; qualifications</h2>
+<p>Qualifications achieved during my cadet career, rather than a statement of current certification validity.</p>
+<div class="panel-grid">
+<article class="panel"><h3>Leadership &amp; instruction</h3><div class="qualification"><b>Leadership</b><span>Blue · Bronze · Silver</span></div><div class="qualification"><b>Cadet Method of Instruction</b><span>Lanyard</span></div><div class="qualification"><b>Road Marching Team Leader</b><span>RMTL</span></div></article>
+<article class="panel"><h3>Technical &amp; academic</h3><div class="qualification"><b>Master Air Cadet</b><span>Senior and Master achieved February 2025</span></div><div class="qualification"><b>Radio Communications</b><span>Silver</span></div><div class="qualification"><b>Cyber Specialist</b></div><div class="qualification"><b>Space Studies</b><span>Blue</span></div><div class="qualification"><b>iDEA Award</b><span>Bronze · Silver</span></div></article>
+<article class="panel"><h3>Practical skills</h3><div class="qualification"><b>Activity First Aid</b><span>Silver</span></div><div class="qualification"><b>Road Marching</b><span>Silver</span></div><div class="qualification"><b>Instrumentalist</b><span>Bronze</span></div><div class="qualification"><b>Shooting</b><span>Blue · Bronze · Silver · Gold</span></div></article>
+<article class="panel"><h3>Personal development</h3><div class="qualification"><b>Duke of Edinburgh's Award</b><span>Bronze (2022)</span></div><div class="qualification"><b>Duke of Edinburgh's Award</b><span>Silver (2024)</span></div><div class="qualification"><b>Duke of Edinburgh's Award</b><span>Gold (2025)</span></div></article>
+</div>
+</section>
+<section class="cadet-section" id="awards">
+<h2>Awards &amp; recognition</h2>
+<div class="award-list">
+<article class="award"><h3>Deputy Lord-Lieutenant's Award</h3><p>23 June 2025</p></article>
+<article class="award"><h3>Jack Petchey Achievement Award</h3><p>2024</p></article>
+<article class="award"><h3>Cadet 50</h3><p>2023 and 2024</p></article>
+<article class="award"><h3>Commonwealth Match D medallion</h3><p>2023–2024</p></article>
+<article class="award"><h3>McGrath Trophy</h3><p>Three team victories · 2022–2024</p></article>
+<article class="award"><h3>Gold Duke of Edinburgh's Award</h3><p>2025</p></article>
+</div>
+<blockquote><p>“The careful planning and consistent training required to win the competition shows excellent qualities of leadership, team work and determination.”</p><p>“He embodies the spirit for Squadron and is a worthy ambassador demonstrating integrity and excellence.”</p><cite>Squadron nomination statement</cite></blockquote>
+</section>
+<section class="cadet-section" id="reflection">
+<h2>Beyond the uniform</h2>
+<div class="reflection">
+<p>Throughout my time in the RAF Air Cadets, the organisation has provided me with a wealth of skills and experiences that have shaped me into the person I am today. I remember joining the squadron as a shy and reserved individual, unaware of how much the following years would bring me out of my shell.</p>
+<p>My confidence and ability to lead have developed significantly through the challenges and opportunities I have embraced. From leading competition teams to commanding entire flights, I have learned how to manage, motivate and support individuals with different personalities, abilities and aspirations.</p>
+<p>Setbacks were an inevitable part of my cadet career, but they taught me that even in the most discouraging circumstances, perseverance, effort and a positive mindset can help me overcome challenges. The organisation has encouraged me to embrace every opportunity and never shy away from a challenge, an attitude I continue to apply throughout my university and professional life.</p>
+<p>Above all, I am most proud of my ability to help others reach the level I have achieved, or even surpass it. Seeing individuals develop their confidence, realise their potential and succeed under my mentorship has been one of the most rewarding aspects of my cadet career.</p>
+</div>
+</section>
+<a class="back" href="index.html#leadership">&larr; Back to portfolio</a>
+</div>
+</main>
+<footer><div class="footer-name">Eesa Chohan.</div><p>Engineering. Leadership. Innovation.</p><a href="https://github.com/Eesacho" target="_blank" rel="noopener">GitHub</a><p>&copy; 2026 Eesa Chohan</p></footer>
+</body>
+</html>
